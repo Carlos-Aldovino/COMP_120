@@ -1,5 +1,3 @@
-S/W
+Software
 Engineering
 Fundamentals
-
-By Carlos Aldovino
